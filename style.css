@@ -1,0 +1,9 @@
+body {
+    background-color: rgba(48, 47, 47, 0.863);
+}
+
+.card {
+    background-color: rgb(243, 242, 242);
+    width: 300px;
+    padding: 30px;
+}
